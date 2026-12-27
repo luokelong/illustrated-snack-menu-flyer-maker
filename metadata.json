@@ -1,0 +1,8 @@
+{
+  "name": "Illustrated Snack Menu Flyer Maker",
+  "description": "Customize menu items, prices, illustrations, layout & themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
