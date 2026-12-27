@@ -8,6 +8,8 @@ Create charming, boutique-style snack menu flyers in seconds right from your bro
 
 Visit [https://printreadytool.com/tools/illustrated-snack-menu-flyer-maker](https://printreadytool.com/tools/illustrated-snack-menu-flyer-maker) to try out the online tool.
 
+![A Illustrated Snack Menu Flyer Maker]([https://example.com](https://static.printreadytool.com/tool-preview/1798356420457-zwbgit.png))
+
 ## Key Features
 
 - **100% Vector PDF Output** — Every checkerboard square, stippled fruit or snack illustration, sparkle, rule line, and letter exports as scalable vector paths so your printed flyers stay crisp at any home or print-shop DPI.
