@@ -6,6 +6,8 @@
 
 Create charming, boutique-style snack menu flyers in seconds right from your browser—no design software required. **Illustrated Snack Menu Flyer Maker** turns your snack list and prices into a crisp checkerboard-framed poster or two-up half-page handout complete with fine stippled vector illustrations, balanced typography, instant US Letter and A4 sizing, and razor-sharp vector PDF export.
 
+Visit [https://printreadytool.com/tools/illustrated-snack-menu-flyer-maker](https://printreadytool.com/tools/illustrated-snack-menu-flyer-maker) to try out the online tool.
+
 ## Key Features
 
 - **100% Vector PDF Output** — Every checkerboard square, stippled fruit or snack illustration, sparkle, rule line, and letter exports as scalable vector paths so your printed flyers stay crisp at any home or print-shop DPI.
