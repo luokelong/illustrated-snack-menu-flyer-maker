@@ -8,7 +8,7 @@ Create charming, boutique-style snack menu flyers in seconds right from your bro
 
 Visit [https://printreadytool.com/tools/illustrated-snack-menu-flyer-maker](https://printreadytool.com/tools/illustrated-snack-menu-flyer-maker) to try out the online tool.
 
-![A Illustrated Snack Menu Flyer Maker]([https://example.com](https://static.printreadytool.com/tool-preview/1798356420457-zwbgit.png))
+![A Illustrated Snack Menu Flyer Maker](https://static.printreadytool.com/tool-preview/1798356420457-zwbgit.png)
 
 ## Key Features
 
